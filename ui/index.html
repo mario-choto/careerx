@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerX</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="hero">
+        <h1>CareerX</h1>
+        <p>Discover your strengths, best-fit roles, learning path, and salary outlook.</p>
+      </div>
+
+      <div id="root"></div>
+    </div>
+
+    <script>
+      window.wxOConfiguration = {
+        orchestrationID: "20260317-0242-4396-7070-f376a3ad3911_20260317-0243-0057-7076-cf023a4fabce",
+        hostURL: "https://dl.watson-orchestrate.ibm.com",
+        rootElementID: "root",
+        showLauncher: true,
+        chatOptions: {
+          agentId: "bd4273fb-7084-4842-b647-3c8df621d1b2",
+          agentEnvironmentId: "001399bc-4196-4c5b-808e-6a5c7d8bba75"
+        }
+      };
+
+      setTimeout(function () {
+        const script = document.createElement("script");
+        script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+        script.addEventListener("load", function () {
+          wxoLoader.init();
+        });
+        document.head.appendChild(script);
+      }, 0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+IBM SkillsBuild - Data Analytics Learning Paths
+
+Relevant learning topics:
+- Data analysis fundamentals
+- Excel for analysis
+- Data visualization
+- SQL fundamentals
+- Python basics for data work
+- Business intelligence concepts
+
+Good for roles:
+- business analyst
+- junior data analyst
+- reporting analyst
+- operations analyst
+
+Best for learners who need:
+- stronger data literacy
+- dashboard skills
+- better reporting skills
+- practical analytics foundations

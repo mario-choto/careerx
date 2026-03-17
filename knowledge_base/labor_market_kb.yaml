@@ -1,0 +1,10 @@
+spec_version: v1
+kind: knowledge_base
+name: labor_market_kb
+description: Labor market and salary guidance for CareerX by role and location.
+documents:
+  - la_business_analyst_market.txt
+  - la_marketing_analyst_market.txt
+  - la_customer_success_analyst_market.txt
+vector_index:
+  embeddings_model_name: ibm/slate-125m-english-rtrvr-v2

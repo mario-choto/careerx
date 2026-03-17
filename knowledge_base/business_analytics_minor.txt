@@ -1,0 +1,21 @@
+Business Analytics Minor
+
+Typical requirements:
+- Introduction to Statistics
+- Excel for Business or Spreadsheet Analytics
+- Introduction to Programming or Introduction to Python
+- Database Fundamentals
+- Business Intelligence or Data Visualization
+- Marketing Analytics or Predictive Analytics
+
+This pathway is a strong fit for students interested in:
+- business analysis
+- reporting
+- dashboards
+- data-informed decision making
+
+Common outcomes:
+- business analyst
+- junior data analyst
+- reporting analyst
+- operations analyst

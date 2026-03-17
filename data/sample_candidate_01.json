@@ -1,0 +1,39 @@
+{
+  "name": "Alex Martinez",
+  "education": [
+    {
+      "school": "Community College",
+      "program": "Business Administration",
+      "status": "in progress"
+    }
+  ],
+  "classes_taken": [
+    "Introduction to Statistics",
+    "Excel for Business",
+    "Public Speaking",
+    "Principles of Marketing",
+    "Introduction to Python"
+  ],
+  "work_experience": [
+    {
+      "role": "Retail Sales Associate",
+      "duration": "2 years",
+      "details": [
+        "Helped customers choose products",
+        "Resolved complaints",
+        "Tracked daily sales goals",
+        "Worked in a team environment"
+      ]
+    }
+  ],
+  "projects": [
+    "Built a small sales dashboard in Excel",
+    "Created a simple Python script to organize customer data"
+  ],
+  "certifications": [],
+  "interests": [
+    "business analysis",
+    "customer success",
+    "marketing analytics"
+  ]
+}

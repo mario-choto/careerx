@@ -1,0 +1,8 @@
+I tried to enable a GUI chat like but only went as far as setting up the html fild and css.
+IBM’s docs say embedded chat requires:
+security configured in Orchestrate,
+a server-side component,
+a JWT generated server-side,
+and the client page using that token
+
+and I was exhausted already... :P

@@ -1,0 +1,10 @@
+spec_version: v1
+kind: knowledge_base
+name: skillsbuild_kb
+description: IBM SkillsBuild-aligned learning resources for CareerX.
+documents:
+  - skillsbuild_data_analytics.txt
+  - skillsbuild_business_foundations.txt
+  - skillsbuild_marketing_digital.txt
+vector_index:
+  embeddings_model_name: ibm/slate-125m-english-rtrvr-v2

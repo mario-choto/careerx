@@ -1,0 +1,6 @@
+source .venv/bin/activateset -asource .envset +aorchestrate env activate cloud --api-key "$WATSONX_ORCHESTRATE_APIKEY"
+orchestrate env list
+
+
+cd ui
+python3 -m http.server 8000
